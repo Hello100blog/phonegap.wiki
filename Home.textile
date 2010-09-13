@@ -1,1 +1,14 @@
-Welcome to the gap wiki!
+h1. PhoneGap Docs
+
+Here are the official PhoneGap Docs. For tutorials and getting started guides visit our "community wiki":http://phonegap.pbwiki.com/ 
+
+h2. API
+
+* Device
+* Acceleration
+* Accelerometer
+* Contacts
+* Geolocation
+* Vibration
+* Orientation
+* Sound
