@@ -1,11 +1,14 @@
 # PhoneGap Wiki
 
-## Getting Started
-### PhoneGap Build
-### Creating a New Project
-#### Command-Line Approach
-#### IDE Approach
-### Upgrading a Project
+## PhoneGap Project
+### Setup Project in the Cloud
+* PhoneGap Build
+
+### Setup Project Locally
+* Command-Line Approach
+* IDE Approach
+* Upgrading a Project
+
 ## Application Development
 ## Plugin Development
 ## Contributing
