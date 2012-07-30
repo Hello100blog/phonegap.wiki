@@ -1,6 +1,4 @@
-# PhoneGap Wiki
-
-## PhoneGap Project
+## Project Setup
 ### Cloud-Based
 * [PhoneGap Build](https://build.phonegap.com/docs)
 
