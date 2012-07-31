@@ -12,6 +12,7 @@
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
 * [Platform Security](wiki/Platform-Security)
 * [iFrame Usage](wiki/iFrame-Usage)
+* [Debugging in PhoneGap](wiki/Debugging-in-PhoneGap)
 
 ## Plugin Development
 * [Hello World Example](http://docs.phonegap.com/guide_plugin-development_index.md.html)
