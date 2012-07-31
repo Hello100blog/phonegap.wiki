@@ -19,6 +19,7 @@
 
 ### Mobile Web
 * [iFrame Usage](wiki/iFrame-Usage)
+* [Prevent Scrolling](wiki/Prevent-Scrolling)
 
 ## Plugin Development
 * [Hello World Example](http://docs.phonegap.com/guide_plugin-development_index.md.html)
