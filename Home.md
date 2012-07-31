@@ -13,6 +13,7 @@
 * [Platform Security](wiki/Platform-Security)
 * [iFrame Usage](wiki/iFrame-Usage)
 * [Debugging in PhoneGap](wiki/Debugging-in-PhoneGap)
+* [Back Button](wiki/Back-Button)
 
 ## Plugin Development
 * [Hello World Example](http://docs.phonegap.com/guide_plugin-development_index.md.html)
