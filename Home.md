@@ -1,8 +1,8 @@
 ## Project Setup
-### Cloud-Based
+### Project Setup in the Cloud
 * [PhoneGap Build](https://build.phonegap.com/docs)
 
-### Local Machine
+### Project Setup on your Machine
 * [Command-Line Approach](http://docs.phonegap.com/guide_command-line_index.md.html)
 * [IDE Approach](http://docs.phonegap.com/guide_getting-started_index.md.html)
 * [Upgrading a Project](http://docs.phonegap.com/guide_upgrading_index.md.html)
