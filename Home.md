@@ -10,7 +10,7 @@
 ## Application Development
 * [Domain Whitelisting](http://docs.phonegap.com/guide_whitelist_index.md.html)
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
-* [Platform Security](platform-security)
+* [Platform Security](Platform Security)
 
 ## Plugin Development
 * [Hello World Example](http://docs.phonegap.com/guide_plugin-development_index.md.html)
