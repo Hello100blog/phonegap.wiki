@@ -14,6 +14,7 @@
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
 * [Platform Security](wiki/Platform-Security)
 * [Back Button Usage](wiki/Back-Button-Usage)
+* [In-App Advertisements](wiki/In-App-Advertisements]
 
 ### Mobile Web
 * [iFrame Usage](wiki/iFrame-Usage)
