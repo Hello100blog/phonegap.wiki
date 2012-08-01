@@ -95,7 +95,7 @@ You can [run Weinre locally](http://people.apache.org/~pmuellr/weinre/docs/lates
 WebKit has the ability to connect it's WebInspector to remote WebKit browsers, although few mobile platform support this feature.
 
 - [BlackBerry supports Remote Web Inspector](http://docs.blackberry.com/en/developers/deliverables/38982/Getting_started_with_Web_Inspector_1695020_11.jsp)
-- [iOS has unofficial support for Remote Web Inspector]http://www.mobilexweb.com/blog/debugging-web-safari-phonegap-iphone-ipad)
+- [iOS has unofficial support for Remote Web Inspector](http://www.mobilexweb.com/blog/debugging-web-safari-phonegap-iphone-ipad)
 
 #### Additional Debugging Resources
 
