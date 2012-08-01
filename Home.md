@@ -28,6 +28,6 @@
 
 ## Contributing
 * [Git Setup](wiki/Git-Setup)
-* [Git Forking a Project](Git-Forking-a-Project)
-* [Git Contributor Workflow](Git-Contributor-Workflow)
-* [Git Commit Message Format](Git-Commit-Message-Format)
+* [Git Forking a Project](wiki/Git-Forking-a-Project)
+* [Git Contributor Workflow](wiki/Git-Contributor-Workflow)
+* [Git Commit Message Format](wiki/Git-Commit-Message-Format)
