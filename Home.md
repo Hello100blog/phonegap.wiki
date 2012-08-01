@@ -37,6 +37,12 @@
 
 ## 4. Contributing
 
+### 4.1 Community
+
+* [PhoneGap Community Release Notes](http://github.com/phonegap/phonegap-community)
+
+### 4.2 Git Version Control
+
 * [[Git Setup]]
 * [[Git Forking a Project]]
 * [[Git Contributor Workflow]]
