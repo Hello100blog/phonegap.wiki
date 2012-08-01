@@ -27,3 +27,7 @@
 * [Hello World Example](http://docs.phonegap.com/guide_plugin-development_index.md.html)
 
 ## Contributing
+* [Git Setup](wiki/Git-Setup)
+* [Git Forking a Project](Git-Forking-a-Project)
+* [Git Contributor Workflow](Git-Contributor-Workflow)
+* [Git Commit Message Format](Git-Commit-Message-Format)
