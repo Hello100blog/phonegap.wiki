@@ -18,18 +18,18 @@
 
 ### 2.1 PhoneGap
 
-* [Debugging in PhoneGap](wiki/Debugging-in-PhoneGap)
-* [App Icon Sizes](wiki/App-Icon-Sizes)
+* [[Debugging in PhoneGap]]
+* [[App Icon Sizes]]
 * [Domain Whitelisting](http://docs.phonegap.com/guide_whitelist_index.md.html)
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
-* [Platform Security](wiki/Platform-Security)
-* [Back Button Usage](wiki/Back-Button-Usage)
-* [In-App Advertisements](wiki/In-App-Advertisements)
+* [[Platform Security]]
+* [[Back Button Usage]]
+* [[In-App Advertisements]]
 
 ### 2.2 Mobile Web
 
-* [iFrame Usage](wiki/iFrame-Usage)
-* [Prevent Scrolling](wiki/Prevent-Scrolling)
+* [[iFrame Usage]]
+* [[Prevent Scrolling]]
 
 ## 3. Plugin Development
 
@@ -37,7 +37,7 @@
 
 ## 4. Contributing
 
-* [Git Setup](wiki/Git-Setup)
-* [Git Forking a Project](wiki/Git-Forking-a-Project)
-* [Git Contributor Workflow](wiki/Git-Contributor-Workflow)
-* [Git Commit Message Format](wiki/Git-Commit-Message-Format)
+* [[Git Setup]]
+* [[Git Forking a Project]]
+* [[Git Contributor Workflow]]
+* [[Git Commit Message Format]]
