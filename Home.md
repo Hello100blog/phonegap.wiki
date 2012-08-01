@@ -6,7 +6,7 @@
 
 ### 1.1 Project Setup in the Cloud
 
-* [PhoneGap Build](https://build.phonegap.com/docs)
+* [Using PhoneGap Build](https://build.phonegap.com/docs)
 
 ### 1.2 Project Setup on your Machine
 
