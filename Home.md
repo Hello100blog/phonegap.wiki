@@ -33,7 +33,7 @@
 
 ## 3. Plugin Development
 
-* [Hello World Example](http://docs.phonegap.com/guide_plugin-development_index.md.html)
+* [Hello World Example](http://docs.phonegap.com/en/2.0.0/guide_plugin-development_index.md.html)
 
 ## 4. Contributing
 
