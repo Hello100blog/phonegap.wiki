@@ -52,7 +52,7 @@ The fetch command simply grabs the latest from apache/incubator-cordova-docs wit
 
 `git remote -v` is a useful command when you forget the name of a remote repository.
 
-### Update Your Repository
+## Update Your Repository
 
     $ git checkout master
     $ git pull apache master
