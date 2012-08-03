@@ -4,6 +4,8 @@
 
 > We've carefully hand-picked articles from the [old PhoneGap Wiki](http://phonegap.pbworks.com). If we overlooked your favourite, then feel free to it.
 
+> The [old PhoneGap Wiki](http://phonegap.pbworks.com) reference is will not work for the next 72 hours, while the DNS propagates.
+
 ## 1. Project Setup
 
 ### 1.1 Project Setup in the Cloud
