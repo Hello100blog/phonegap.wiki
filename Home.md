@@ -39,7 +39,7 @@
 
 ## 4. Contributing
 
-### 4.1 Promoting your Work
+### 4.1 Promote your Work
 
 * [PhoneGap Community Release Notes](http://github.com/phonegap/phonegap-community)
 
