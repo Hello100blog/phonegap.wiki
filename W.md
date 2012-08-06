@@ -1,1 +1,0 @@
-# diqushnc qjscsuqnc ,dsln
