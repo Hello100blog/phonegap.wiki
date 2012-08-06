@@ -1,0 +1,1 @@
+Please stop linking to blank pages
