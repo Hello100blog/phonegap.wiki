@@ -1,4 +1,4 @@
-# PhoneGap Wiki
+# PhoneGap Wiki of
 
 > The PhoneGap Wiki is a homegrown, organic, free-range breed of articles about PhoneGap and the greater Mobile Web.
 
