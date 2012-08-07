@@ -23,9 +23,6 @@
 * [[Debugging in PhoneGap]]
 * [[App Icon Sizes]]
 * [Domain Whitelisting](http://docs.phonegap.com/guide_whitelist_index.md.html)
-* [Verfugen von Naturstein](http://www.mainbrick.com/shop/product/pflasterfugenmoertel/pflasterfugenmoertel-wassertolerant-und-allwettertauglich.html)
-* [Terrasse versiegeln](http://www.mainbrick.com/shop/product/nano-bodenversiegelung/nano-bodenversiegelung-zur-abdichtung-von-allen-steinflaechen.html)
-* [Fliesen imprägnieren](http://www.mainbrick.com/shop/product/impraegnierung/impraegnierung-zum-schutz-von-rohren-beton-pflastersteinen.html)
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
 * [[Platform Security]]
 * [[Back Button Usage]]
