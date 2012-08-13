@@ -36,8 +36,10 @@
 ## webOS
 ### Main Icon
 - 64px
-    - [Mojo Design Icons](http://www.webos-internals.org/wiki/Mojo_Design_Icons)
-    - [Packaging Standards](http://www.webos-internals.org/wiki/Packaging_Standards)
+
+### More Info
+- [Mojo Design Icons](http://www.webos-internals.org/wiki/Mojo_Design_Icons)
+- [Packaging Standards](http://www.webos-internals.org/wiki/Packaging_Standards)
  
 ## Windows Phone
 ### Home Screen
