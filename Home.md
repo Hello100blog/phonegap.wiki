@@ -24,7 +24,7 @@
 * [[App Icon Sizes]]
 * [Domain Whitelisting](http://docs.phonegap.com/guide_whitelist_index.md.html)
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
-* [[Platform Settings]
+* [[Platform Settings]]
 * [[Platform Security]]
 * [[Back Button Usage]]
 * [[In-App Advertisements]]
