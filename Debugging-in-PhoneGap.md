@@ -106,6 +106,8 @@ WebKit has the ability to connect it's WebInspector to remote WebKit browsers, a
 
 When all else fails, you can always use `console.log('...');` or `alert('...');` to mobile web application. I know it's not pretty, but it can help when you're in a jam.
 
+Advance log message handling can be found on [[Exception Log Handling]].
+
 #### Android
 
 On Android, all `console.log('...');` messages will appear as printouts in the command-line tool `logcat`, which is bundled with the Android SDK and integrated into the Android Eclipse plugin.
@@ -116,4 +118,4 @@ On BlackBerry, all `console.log('...');`  are printed to the BlackBerry's Event 
 
 #### iOS
 
-On iOS, all `console.log('...');` are output to the Xcode Debug Area console.
+On iOS, all `console.log('...');` are output to the Xcode Debug Area console. 
