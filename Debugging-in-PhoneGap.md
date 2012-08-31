@@ -106,7 +106,7 @@ WebKit has the ability to connect it's WebInspector to remote WebKit browsers, a
 
 When all else fails, you can always use `console.log('...');` or `alert('...');` to mobile web application. I know it's not pretty, but it can help when you're in a jam.
 
-Advance log message handling can be found on [[Exception Log Handling]].
+Advanced log message handling can be found on [[Exception Log Handling]].
 
 #### Android
 
