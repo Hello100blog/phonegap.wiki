@@ -4,55 +4,55 @@
 
 ### Format
 
-PNG _(recommended)_
+**PNG** _(recommended)_
 
 ### Dimensions
 
 - LDPI:
-  - Portrait: 200x320px
-  - Landscape: 320x200px
+  - Portrait: **200x320px**
+  - Landscape: **320x200px**
 - MDPI:
-  - Portrait: 320x480px
-  - Landscape: 480x320px
+  - Portrait: **320x480px**
+  - Landscape: **480x320px**
 - HDPI:
-  - Portrait: 480x800px
-  - Landscape: 800x280px
+  - Portrait: **480x800px**
+  - Landscape: **800x280px**
 - XHDPI:
-  - Portrait: 720px1280px
-  - Landscape: 1280x720px
+  - Portrait: **720px1280px**
+  - Landscape: **1280x720px**
 
 ## Bada
 
 ### Format
 
-PNG _(recommended)_
+**PNG** _(recommended)_
 
 ### Dimensions
 
-- Portrait: 480x800px
+- Portrait: **480x800px**
 - Landscape: unsupported
 
 ## Bada-WAC
 
 ### Format
 
-PNG _(recommended)_
+**PNG** _(recommended)_
 
 ### Dimensions
 
-- Type 3: 320x480px
-- Type 4: 480x800px
-- Type 5: 240x400px
+- Type 3: **320x480px**
+- Type 4: **480x800px**
+- Type 5: **240x400px**
 
 ## BlackBerry
 
 ### Format
 
-PNG _(recommended)_
+**PNG** _(recommended)_
 
 ### Dimensions
 
-- Recommended size: 250x250px
+- Recommended size: **250x250px**
 
 ### Notes
 
@@ -66,24 +66,24 @@ PNG _(recommended)_
 
 ### Format
 
-PNG _(recommended)_
+**PNG** _(recommended)_
 
 ### Dimensions
 
 - Tablet (iPad)
   - Non-Retina (1x)
-    - Portrait: 768x1004px
-    - Landscape: 1024x748px
+    - Portrait: **768x1004px**
+    - Landscape: **1024x748px**
   - Retina (2x)
-    - Portrait: 1526x2008px
-    - Landscape: 2048x1496px
+    - Portrait: **1526x2008px**
+    - Landscape: **2048x1496px**
 - Handheld (iPhone, iPod)
   - Non-Retina (1x)
-    - Portrait: 320x480px
-    - Landscape: 480x320px
+    - Portrait: **320x480px**
+    - Landscape: **480x320px**
   - Retina (2x)
-    - Portrait: 640x960px
-    - Landscape: 960x640px
+    - Portrait: **640x960px**
+    - Landscape: **960x640px**
 
 ### Notes
 
@@ -95,11 +95,11 @@ The above dimensions are assuming that you have chosen to follow this recommenda
 
 ### Format
 
-PNG _(recommended)_
+**PNG** _(recommended)_
 
 ### Dimensions
 
-- Recommended size: 64x64px
+- Recommended size: **64x64px**
 
 ### Notes
 
@@ -111,11 +111,11 @@ PNG _(recommended)_
 
 ### Format
 
-JPG _(required)_
+**JPG** _(required)_
 
 ### Dimensions
 
-- Portait: 480x800px
+- Portait: **480x800px**
 - Landscape: unsupported
 
 ### Notes
