@@ -22,6 +22,7 @@
 
 * [[Debugging in PhoneGap]]
 * [[App Icon Sizes]]
+* [[App Splash Screen Sizes]]
 * [Domain Whitelisting](http://docs.phonegap.com/guide_whitelist_index.md.html)
 * [Embedding the WebView](http://docs.phonegap.com/en/2.0.0/guide_cordova-webview_index.md.html)
 * [[Custom URL Handling]]
