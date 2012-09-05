@@ -4,7 +4,7 @@
 
 ### Format
 
-**PNG** _(recommended)_
+**9-Patch PNG** _(recommended)_
 
 ### Dimensions
 
