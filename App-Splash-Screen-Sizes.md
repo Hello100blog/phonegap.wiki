@@ -16,7 +16,7 @@
   - Landscape: **480x320px**
 - HDPI:
   - Portrait: **480x800px**
-  - Landscape: **800x280px**
+  - Landscape: **800x480px**
 - XHDPI:
   - Portrait: **720px1280px**
   - Landscape: **1280x720px**
