@@ -84,6 +84,9 @@
   - Retina (2x)
     - Portrait: **640x960px**
     - Landscape: **960x640px**
+  - iPhone 5 Retina (2x)
+    - Portrait: **640x1136px**
+    - Landscape: **1136x640px**
 
 ### Notes
 
