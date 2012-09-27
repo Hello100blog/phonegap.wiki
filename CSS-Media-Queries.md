@@ -22,8 +22,8 @@ The simplest way is to build one CSS file and have the media queries within the 
 ## Important considerations
 
 Different devices have different screen sizes for PhoneGap's use in px, examples are:
-iPhone 3G/3GS/4/4S = 320 wide x 480 high
-Android HD = 360 x 567
+* iPhone 3G/3GS/4/4S = 320 wide x 480 high
+* Android HD = 360 wide x 567 high
 
 Note that PhoneGap seems to "ignore" the pixel density and average it down to half of the higher resolution screens, thus nullifying the iPhone "Retina Display".
 
