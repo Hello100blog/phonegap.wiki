@@ -75,7 +75,7 @@
     - Portrait: **768x1004px**
     - Landscape: **1024x748px**
   - Retina (2x)
-    - Portrait: **1526x2008px**
+    - Portrait: **1536x2008px**
     - Landscape: **2048x1496px**
 - Handheld (iPhone, iPod)
   - Non-Retina (1x)
