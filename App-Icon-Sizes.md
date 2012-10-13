@@ -1,3 +1,6 @@
+## Webapp
+- 57 px, add as `<link rel="apple-touch-icon" href="icon.png">`
+
 ## iOS
 - 57 px, iPhone
 - 72 px, iPad
