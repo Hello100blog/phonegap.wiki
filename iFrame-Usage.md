@@ -15,3 +15,7 @@
 - Enabling iFrames on PhoneGap-iOS requires that you whitelist the iframe domains and enable "OpenAllWhitelistURLsInWebView". While this doesn't sound like a problem, many applications want to open specific sites in MobileSafari (not a ChildBrowser), which cannot be accomplished easily when "OpenAllWhitelistURLsInWebView" is enabled.
 - To change OpenAllWhitelistURLsInWebView open the Cordova.plist file in Xcode. 
 - To whitelist a domain. Add it to the ExternalHosts array in the Cordova.plist file. Simply press the + next to the ExternalHosts title and when the item0 appears bellow add your domain to the value section (in the format example.com).
+
+### Note
+
+When using native scrolling on iOS 5 and above, iFrames can potentially interfere and cause the scrolling gestures to be incorrectly interpreted. This is a bug within Apple's implementation, and the only workaround is to avoid the use of iFrames or use a different scrolling library (such as iScroll).
