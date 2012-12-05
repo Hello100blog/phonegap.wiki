@@ -12,7 +12,7 @@ Follow these easy steps in your Admob Account:
  
 Now back to Eclipse or your IDE of choice:
 
-- Download the adMob sdk and include it in your project.  [Follow the instructions here](https://developers.google.com/mobile-ads-sdk/docs/android/fundamentalsFollow%20the%20instructions%20here).
+- Download the adMob sdk and include it in your project.  [Follow the instructions here](https://developers.google.com/mobile-ads-sdk/docs/android/fundamentals).
 - Don't forget to add "Import com.google.ads.* " in your Main Java Activity
 add the following to your AndroidManifest.xml
  
