@@ -54,3 +54,4 @@
 - [[Git Commit Message Format]]
 
 ## 5. Tutorials
+- [Developing a PhoneGap Application](http://coenraets.org/blog/phonegap-tutorial/) by [Christophe Coenraets](http://www.twitter.com/ccoenraets)
