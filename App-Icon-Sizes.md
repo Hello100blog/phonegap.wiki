@@ -12,10 +12,18 @@
 - 58 px, iPhone 4 Settings/Spotlight
 - 64 px document icon
 - 320 px document icon
+- 320 x 480 px iPhone and iPod touch Splash
+- 640 x 960 px iPhone and iPod touch Splash (@2x)
+- 640 x 1136 px iPhone 5 and iPod touch (5th generation) (@2x)
+- 768 x 1004 px iPad (portrait)
+- 1536 x 2008 px iPad (@2x) (portrait)
+- 1024 x 748 px iPad (landscape)
+- 2048 x 1496 px iPad (@2x) (landscape)
 
 ### More Info
 - [Apple Guidelines](http://developer.apple.com/library/ios/#documentation/userexperience/conceptual/mobilehig/IconsImages/IconsImages.html)
 - [iOS App Icon Sizes](http://mrgan.tumblr.com/post/708404794/ios-app-icon-sizes)
+- [App Launch Default Images](http://developer.apple.com/library/ios/#documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/App-RelatedResources/App-RelatedResources.html#//apple_ref/doc/uid/TP40007072-CH6-SW12)
  
 ## Android
 - 96px (xhdpi) 
