@@ -55,3 +55,4 @@
 
 ## 5. Tutorials
 - [Developing a PhoneGap Application](http://coenraets.org/blog/phonegap-tutorial/) by [Christophe Coenraets](http://www.twitter.com/ccoenraets)
+- [My Workflow for Developing PhoneGap Applications](http://www.tricedesigns.com/2013/01/18/my-workflow-for-developing-phonegap-applications/) by [Andrew Trice](http://twitter.com/andytrice)
