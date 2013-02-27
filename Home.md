@@ -55,4 +55,10 @@
 
 ## 5. Tutorials
 - [Developing a PhoneGap Application](http://coenraets.org/blog/phonegap-tutorial/) by [Christophe Coenraets](http://www.twitter.com/ccoenraets)
+- [Bodenversiegelung](http://www.mainbrick.com/shop/product/nano-bodenversiegelung/nano-bodenversiegelung-zur-abdichtung-von-allen-steinflaechen.html)
+- [Terrasse versiegeln](http://www.mainbrick.com/shop/product/nano-bodenversiegelung/nano-bodenversiegelung-zur-abdichtung-von-allen-steinflaechen.html)
+- [Pflasterfugenmörtel wasserdurchlässig](http://www.mainbrick.com/shop/product/pflasterfugenmoertel/pflasterfugenmoertel-wassertolerant-und-allwettertauglich.html)
+- [Pflaster verfugen](http://www.mainbrick.com/shop/product/pflasterfugenmoertel/pflasterfugenmoertel-wassertolerant-und-allwettertauglich.html)
+- [Balon imprägnieren](http://www.mainbrick.com/shop/product/impraegnierung/impraegnierung-zum-schutz-von-rohren-beton-pflastersteinen.html)
+- [imprägnieren](http://www.mainbrick.com/shop/product/impraegnierung/impraegnierung-zum-schutz-von-rohren-beton-pflastersteinen.html)
 - [My Workflow for Developing PhoneGap Applications](http://www.tricedesigns.com/2013/01/18/my-workflow-for-developing-phonegap-applications/) by [Andrew Trice](http://twitter.com/andytrice)
