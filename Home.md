@@ -2,8 +2,6 @@
 
 > The PhoneGap Wiki is a homegrown, organic, free-range breed of articles about PhoneGap and the greater Mobile Web.
 
-> We've carefully hand-picked articles from the [old PhoneGap Wiki](http://phonegap.pbworks.com). If we overlooked your favourite, then feel free to add it.
-
 ## 1. Project Setup
 
 ### 1.1 Project Setup in the Cloud
