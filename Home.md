@@ -54,12 +54,3 @@
 ## 5. Tutorials
 - [Developing a PhoneGap Application](http://coenraets.org/blog/phonegap-tutorial/) by [Christophe Coenraets](http://www.twitter.com/ccoenraets) 
 - [My Workflow for Developing PhoneGap Applications](http://www.tricedesigns.com/2013/01/18/my-workflow-for-developing-phonegap-applications/) by [Andrew Trice](http://twitter.com/andytrice)
-
-[ Mau Bikin Website + Hosting Murah AbizZ? Ke Rajawebhost.com aja!](http://blognyakadhenk.blogspot.com/2013/03/mau-bikin-website-hosting-murah-abizz.html)
-[ Konsumen Cerdas Paham Perlindungan Konsumen](http://blognyakadhenk.blogspot.com/2013/03/konsumen-cerdas-paham-perlindungan.html)
-[ industri dan gudang](http://www.deprimaterra.com/)
-[ DE PRIMATERRA KAWASAN INDUSTRI DAN GUDANG BANDUNG INDONESIA](http://blognyakadhenk.blogspot.com/2012/11/deprimaterracom-kawasan-industri-dan_5755.html)
-[ ESER Unlimited Power Bank](http://blognyakadhenk.blogspot.com/2013/03/eser-unlimited-power-bank.html)
-[ News - Portal Update Released](http://www.koplak.co.uk/)
-[ Fatin Shidqia Lubis](http://www.koplak.co.uk/2013/03/foto-dan-biodata-fatin-shidqia-lubis.html)
-[ Mikha Angelo](http://www.koplak.co.uk/2013/03/biodata-dan-foto-lengkap-penyanyi.html)
