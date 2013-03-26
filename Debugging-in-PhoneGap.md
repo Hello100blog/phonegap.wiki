@@ -86,7 +86,7 @@ After you've developed the first stage of your application with your desktop bro
 
 #### Weinre
 
-Weinre is a remote WebInspector that will debug any browser remotely. It is not quite a full-fledged debugger, but gives you a live view of the DOM and access to the JavaScript console. Unfortunately, no breakpoints or stack traces are available, but the JavaScript console can lends clues to errors.
+Weinre is a remote WebInspector that will debug any browser remotely. It is not quite a full-fledged debugger, but gives you a live view of the DOM and access to the JavaScript console. Unfortunately, no breakpoints or stack traces are available, but the JavaScript console can lend clues about errors.
 
 You can [run Weinre locally](http://people.apache.org/~pmuellr/weinre/docs/latest/) or [use debug.phonegap.com](http://debug.phonegap.com).
 
