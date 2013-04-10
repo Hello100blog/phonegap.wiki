@@ -84,6 +84,10 @@ With the desktop browser, you can leverage the browser's debugging tools. In a W
 
 After you've developed the first stage of your application with your desktop browser, you will want to test it on a mobile device. The main hurtle with testing on a mobile device is that you will not have access to WebInspector. This is where a remote web inspector steps in.
 
+#### Safari Remote Debugging
+
+If you are doing iOS PhoneGap debugging have the [Safari Develop Menu](http://hints.macworld.com/article.php?story=20030110063041629) enabled, you can access the currently active session through the built-in Safari Web Inspector. To activate, go to Develop -> (iPad || iPhone) Simulator (normally, the third menu item) and click the active session you want to connect to. Viola!
+
 #### Weinre
 
 Weinre is a remote WebInspector that will debug any browser remotely. It is not quite a full-fledged debugger, but gives you a live view of the DOM and access to the JavaScript console. Unfortunately, no breakpoints or stack traces are available, but the JavaScript console can lend clues about errors.
