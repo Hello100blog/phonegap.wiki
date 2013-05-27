@@ -109,7 +109,7 @@ Like any web based application, a PhoneGap application is subject to Cross Site 
  
 Use a nonce. Use POST when changing data on the server.
  
-In PhoneGap additional XSS prevention exists in the form of whitelisting domains from which the client can request resources from. This is a platform specific feature that exists on BlackBerry through the config.xml while on Android and iOS it is not currently supported as of PhoneGap 1.0.
+In PhoneGap additional XSS prevention exists in the form of whitelisting domains from which the client can request resources from. This is a platform specific feature that exists on BlackBerry through the config.xml while on Android and iOS it is not currently supported as of PhoneGap 1.0. The whitelisting feature is not supported on Android version lower than 4.0.
  
 #### Injection
  
