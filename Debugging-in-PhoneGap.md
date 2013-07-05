@@ -86,7 +86,7 @@ After you've developed the first stage of your application with your desktop bro
 
 #### Safari Remote Debugging
 
-If you are doing iOS PhoneGap debugging have the [Safari Develop Menu](http://hints.macworld.com/article.php?story=20030110063041629) enabled, you can access the currently active session through the built-in Safari Web Inspector. To activate, go to Develop -> (iPad || iPhone) Simulator (normally, the third menu item) and click the active session you want to connect to. Viola!
+If you are doing iOS PhoneGap debugging have the [Safari Develop Menu](http://hints.macworld.com/article.php?story=20030110063041629) enabled, you can access the currently active session through the built-in Safari Web Inspector. To activate, go to Develop -> (iPad || iPhone) Simulator (normally, the third menu item) and click the active session you want to connect to. Voila!
 
 #### Weinre
 
