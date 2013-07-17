@@ -72,7 +72,7 @@
 
 - Tablet (iPad)
   - Non-Retina (1x)
-    - Portrait: **768x1024px**
+    - Portrait: **768x1004px**
     - Landscape: **1024x748px**
   - Retina (2x)
     - Portrait: **1536x2008px**
