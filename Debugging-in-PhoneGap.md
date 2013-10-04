@@ -82,7 +82,7 @@ With the desktop browser, you can leverage the browser's debugging tools. In a W
 
 ### Remote Web Inspector
 
-After you've developed the first stage of your application with your desktop browser, you will want to test it on a mobile device. The main hurtle with testing on a mobile device is that you will not have access to WebInspector. This is where a remote web inspector steps in.
+After you've developed the first stage of your application with your desktop browser, you will want to test it on a mobile device. The main hurdle with testing on a mobile device is that you will not have access to WebInspector. This is where a remote web inspector steps in.
 
 #### Safari Remote Debugging
 
