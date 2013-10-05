@@ -103,7 +103,6 @@ WebKit has the ability to connect it's WebInspector to remote WebKit browsers, a
 
 #### Additional Debugging Resources
 
-- [SpotNeedle](http://www.spotneedle.com)
 - [JSBin](http://jsbin.com)
 
 ### Log Messages
