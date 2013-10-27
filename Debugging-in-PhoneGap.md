@@ -101,6 +101,25 @@ WebKit has the ability to connect it's WebInspector to remote WebKit browsers, a
 - [BlackBerry supports Remote Web Inspector](http://docs.blackberry.com/en/developers/deliverables/38982/Getting_started_with_Web_Inspector_1695020_11.jsp)
 - [iOS has unofficial support for Remote Web Inspector](http://www.mobilexweb.com/blog/debugging-web-safari-phonegap-iphone-ipad)
 
+#### jsHybugger
+
+jsHybugger is a (commercially available) tool that lets you debug PhoneGap apps on Android using Chrome DevTools. A plugin for PhoneGap 3.x and library for PhoneGap 2.x is available.
+Install jsHybugger from GitHub with the following command. This adds the plugin to your PhoneGap 3.x application.
+
+    phonegap local plugin add https://github.com/jsHybugger/cordova-plugin-jshybugger.git
+
+After installing and starting the app on the device, you can use Chrome DevTools on a desktop machine to debug the app.
+
+##### Example workflow
+
+    phonegap create <name-of-project>
+    cd <name-of-project>
+    phonegap local plugin add https://github.com/jsHybugger/cordova-plugin-jshybugger.git
+    phonegap build android
+    phonegap run android --device
+
+See the [jsHybugger](http://www.jshybugger.com) home page for details.
+
 #### Additional Debugging Resources
 
 - [JSBin](http://jsbin.com)
