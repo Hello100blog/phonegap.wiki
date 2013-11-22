@@ -88,6 +88,11 @@ After you've developed the first stage of your application with your desktop bro
 
 If you are doing iOS PhoneGap debugging and have the [Safari Develop Menu](http://hints.macworld.com/article.php?story=20030110063041629) enabled, you can access the currently active session through the built-in Safari Web Inspector. To activate, go to Develop -> (iPad || iPhone) Simulator (normally, the third menu item) and click the active session you want to connect to. Voila!
 
+#### Chrome Remote Debugging
+
+If you are doing Android PhoneGap debugging and have an Android 4.4 device and Chrome 30+, you can use the
+new [WebView Debugging tools](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#debugging-webviews) added in Android 4.4. You will need to [enable WebView debugging using some code](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#configure-webview), or [by use of a plugin](https://github.com/jrstarke/webview-debug).
+
 #### Weinre
 
 Weinre is a remote WebInspector that will debug any browser remotely. It is not quite a full-fledged debugger, but gives you a live view of the DOM and access to the JavaScript console. Unfortunately, no breakpoints or stack traces are available, but the JavaScript console can lend clues about errors.
