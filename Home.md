@@ -10,7 +10,7 @@
 
 ### 1.2 Project Setup on your Machine
 
-- [Command-Line Approach](http://docs.phonegap.com/en/2.0.0/guide_command-line_index.md.html)
+- [Command-Line Approach](http://docs.phonegap.com/en/3.2.0/guide_cli_index.md.html#The%20Command-Line%20Interface)
 - [IDE Approach](http://docs.phonegap.com/guide_getting-started_index.md.html)
 - [Upgrading a Project](http://docs.phonegap.com/guide_upgrading_index.md.html)
 
