@@ -91,7 +91,7 @@ If you are doing iOS PhoneGap debugging and have the [Safari Develop Menu](http:
 #### Chrome Remote Debugging
 
 If you are doing Android PhoneGap debugging and have an Android 4.4 device and Chrome 30+, you can use the
-new [WebView Debugging tools](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#debugging-webviews) added in Android 4.4. You will need to [enable WebView debugging using some code](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#configure-webview), or [by use of a plugin](https://github.com/jrstarke/webview-debug).
+new [WebView Debugging tools](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#debugging-webviews) added in Android 4.4. If you are using Cordova 3.3 or higher, this is already supported, and only requires the Debuggable flag in your **AndroidManifest.xml**. For Cordova 3.2, you will need to [enable WebView debugging using some code](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#configure-webview), or [by use of a plugin](https://github.com/jrstarke/webview-debug).
 
 #### Weinre
 
