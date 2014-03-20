@@ -75,7 +75,7 @@ With the desktop browser, you can leverage the browser's debugging tools. In a W
 #### Additional Tools
 
 - [PhoneGap Emulator](http://emulate.phonegap.com) uses Ripple to emulate the PhoneGap API.
-- [Ripple Emulator](http://ripple.tinyhippos.com/) emulates the PhoneGap API.
+- [Ripple Emulator](http://ripple.incubator.apache.org/) emulates the PhoneGap API.
 - [ScreenQueri.es](http://screenqueri.es/) to preview exact device screen sizes.
 - [thumbs.js](http://mwbrooks.github.com/thumbs.js/) is a TouchEvent polyfill.
 - [PhoneGap Desktop](https://github.com/jxp/phonegap-desktop) is a mocking library for the PhoneGap API.
