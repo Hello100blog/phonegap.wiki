@@ -2,6 +2,7 @@ Original Article here: http://phonegap.pbworks.com/w/page/27915465/How%20to%20sh
 Create a class that handles the keyboard
 
 
+```
 import com.phonegap.DroidGap;
 import android.content.Context;
 import android.view.inputmethod.InputMethodManager;
@@ -35,11 +36,12 @@ public class KeyBoard {
 
 
 }
+```
 
 In your main activity add a Javascript interface for this class:
 
  
-
+```
 import android.os.Bundle;
 import com.phonegap.*;
 
@@ -57,7 +59,7 @@ public class Mobile_PG extends DroidGap {
     }
 
 }
-
+```
  
 
 From the javascript you now can call window.KeyBoard.showKeyBoard(); to show the soft keyboard and if needed you can hide it with window.KeyBoard.hideKeyBoard();
@@ -67,7 +69,7 @@ From the javascript you now can call window.KeyBoard.showKeyBoard(); to show the
 I copy the android_rules.xml file into my build.xml and then ant compile and ant install. This is how the build.xml looks like:
 
  
-
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="Mobile_PG">
 
@@ -565,3 +567,4 @@ I copy the android_rules.xml file into my build.xml and then ant compile and ant
         <echo>              device.</echo>
     </target>
 </project>
+```
