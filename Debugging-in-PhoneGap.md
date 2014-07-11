@@ -97,7 +97,7 @@ new [WebView Debugging tools](https://developers.google.com/chrome-developer-too
 
 A complete iOS and Android debugging experience for PhoneGap and Cordova apps, debug on both Windows and Mac platforms. Automated plug-and-go debugging with no requirement to build debug support into your app. GapDebug integrated versions of the Safari Webkit Inspector for iOS debugging and Chrome Dev Tools for Android debugging. GapDebug is maintained by Genuitec and is a always free tool. 
 
-[Try GapDebug here.](https://www.genuitec.com/products/gapdebug)
+[Try GapDebug here.](https://www.genuitec.com/products/gapdebug?utm_source=github&utm_medium=forum&utm_campaign=gapdebug)
 
 #### Weinre
 
