@@ -93,6 +93,12 @@ If you are doing iOS PhoneGap debugging and have the [Safari Develop Menu](http:
 If you are doing Android PhoneGap debugging and have an Android 4.4 device and Chrome 30+, you can use the
 new [WebView Debugging tools](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#debugging-webviews) added in Android 4.4. If you are using Cordova 3.3 or higher, this is already supported, and only requires the Debuggable flag in your **AndroidManifest.xml**. For Cordova 3.2, you will need to [enable WebView debugging using some code](https://developers.google.com/chrome-developer-tools/docs/remote-debugging#configure-webview), or [by use of a plugin](https://github.com/jrstarke/webview-debug).
 
+#### GapDebug
+
+A complete iOS and Android debugging experience for PhoneGap and Cordova apps, debug on both Windows and Mac platforms. Automated plug-and-go debugging with no requirement to build debug support into your app. GapDebug integrated versions of the Safari Webkit Inspector for iOS debugging and Chrome Dev Tools for Android debugging. GapDebug is maintained by Genuitec and is a always free tool. 
+
+[Try GapDebug here.](https://www.genuitec.com/products/gapdebug)
+
 #### Weinre
 
 Weinre is a remote WebInspector that will debug any browser remotely. It is not quite a full-fledged debugger, but gives you a live view of the DOM and access to the JavaScript console. Unfortunately, no breakpoints or stack traces are available, but the JavaScript console can lend clues about errors.
