@@ -19,3 +19,5 @@
 ### Note
 
 When using native scrolling on iOS 5 and above, iFrames can potentially interfere and cause the scrolling gestures to be incorrectly interpreted. This is a bug within Apple's implementation, and the only workaround is to avoid the use of iFrames or use a different scrolling library (such as iScroll).
+
+[Wall Putih](http://wallputih.blogspot.com/), [Insveal](http://www.insveal.com) and [Agricultural Social Economics](http://agriculturalsocialeconomics.blogspot.com/)
