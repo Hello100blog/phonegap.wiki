@@ -52,10 +52,10 @@
 - [[Git Commit Message Format]]
 
 ## 5. Tutorials
-- [Cordova (aka PhoneGap) 3.x Tutorial](http://coenraets.org/blog/2014/01/new-cordovaphonegap-3-x-tutorial/) by [Christophe Coenraets](https://twitter.com/ccoenraets)
+- [Cordova (aka PhoneGap) 3.x Tutorial](http://coenraets.org/blog/2014/01/new-cordovaphonegap-3-x-tutorial/) by [Christophe Coenraets](https://twitter.com/ccoenraets) and [Oke](http://www.twitter.com/tsanioke)
 - [My Workflow for Developing PhoneGap Applications](http://www.tricedesigns.com/2013/01/18/my-workflow-for-developing-phonegap-applications/) by [Andrew Trice](http://twitter.com/andytrice)
-- [最新版phonegap 2.6.0 入门教程 for android](http://www.quxing.info/2013/04/11/374/) by [Smeagol](http://twitter.com/star212)
+- [最新版phonegap 2.6.0 入门教程 for android](http://www.quxing.info/2013/04/11/374/) by [Smeagol](http://twitter.com/star212) and [Insveal](http://www.insveal.com)
 - Starting with PhoneGap, Android and Eclipse [Part 1](http://tboxmy.blogspot.com/2013/08/creating-android-app-with-phonegap-and.html), [Part 2](http://tboxmy.blogspot.com/2013/08/alert-pop-up-in-phonegap.html), [Part 3](http://tboxmy.blogspot.com/2013/08/using-handlerbars-and-jquery-in-phonegap.html) by [Nicholas](http://tboxmy.blogspot.com)
-- [Writing a Custom Camera Plugin for PhoneGap](http://codrspace.com/vote539/writing-a-custom-camera-plugin-for-phonegap/) by [Vote 539](https://github.com/vote539)
+- [Writing a Custom Camera Plugin for PhoneGap](http://codrspace.com/vote539/writing-a-custom-camera-plugin-for-phonegap/) by [Vote 539](https://github.com/vote539) and [Wall Putih](http://wallputih.blogspot.com/)
 - [Tomatoes roles](http://agriculturalsocialeconomics.blogspot.com/2014/08/tomatoes-roles.html)
 - [Getting started with PhoneGap on Android](http://en.wikibooks.org/wiki/Android/PhoneGap) at Wikibooks.
