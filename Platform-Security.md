@@ -91,13 +91,13 @@ Network security is no different in a PhoneGap application from a normal web app
 
 Securing the network is primarily achieved through the use of SSL for any requests made to a remote server. In addition to ensure that any sensitive data sent over the network is secured using SSL authenticated sessions should have some timeout associated with them to prevent the use of an old authentication token. In addition to this when an application is paused or closed all session related information should be deleted from the application storage.
  
-See OWASP Top 10: https://www.owasp.org/index.php/Top_10_2010-A9-Insufficient_Transport_Layer_Protection
+See OWASP Top 10: https://www.owasp.org/index.php/Top_10_2010-A9-Insufficient_Transport_Layer_Protection [Insveal](http://www.insveal.com)
  
 #### Insecure Cryptographic Storage
 
 The most common reason for this attack is that data that should be encrypted is stored in cleartext. The use of unsalted hashes to protect passwords is another common flaw that leads to this risk.
 
-See OWASP Top 10: https://www.owasp.org/index.php/Top_10_2010-A7-Insecure_Cryptographic_Storage
+See OWASP Top 10: https://www.owasp.org/index.php/Top_10_2010-A7-Insecure_Cryptographic_Storage [Agricultural Social Economics](http://agriculturalsocialeconomics.blogspot.com/)
  
 ### Application Security
  
@@ -115,7 +115,7 @@ In PhoneGap additional XSS prevention exists in the form of whitelisting domains
  
 We use JSON.parse to prevent malicious content from being executed in the context of your application using something like JavaScript eval(...). There is no built in prevention mechanism against JavaScript injection.
  
-See OWASP Top 10: https://www.owasp.org/index.php/Top_10_2010-A1-Injection
+See OWASP Top 10: https://www.owasp.org/index.php/Top_10_2010-A1-Injection [Pencemaran Air](http://wallputih.blogspot.com/2014/08/pencemaran-air.html)
  
 ## PhoneGap
  
