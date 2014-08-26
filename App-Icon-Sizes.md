@@ -63,4 +63,4 @@
 ### More Info
 - [Application Submission Requirements](http://msdn.microsoft.com/en-us/library/hh184844%28v=VS.92%29.aspx)
 - [Application Bar Icon Buttons for Windows Phone](http://msdn.microsoft.com/en-- us/library/ff431806(v=VS.92).aspx)
-- [How to: Create a Splash Screen for Windows Phone](http://msdn.microsoft.com/en-us/library/ff769511(v=VS.92).aspx)
+- [How to: Create a Splash Screen for Windows Phone](http://msdn.microsoft.com/library/windows/apps/ff769511(v=vs.105).aspx)
