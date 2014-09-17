@@ -59,4 +59,4 @@
 - [Wall Putih](http://wallputih.blogspot.com) by Muh. Tsani
 - [Writing a Custom Camera Plugin for PhoneGap](http://codrspace.com/vote539/writing-a-custom-camera-plugin-for-phonegap/) by [Vote 539](https://github.com/vote539)
 - [Getting started with PhoneGap on Android](http://en.wikibooks.org/wiki/Android/PhoneGap) at Wikibooks.
-- [Getting Started with Mobile App Development with PhoneGap + Yeoman + AngularJS + Ionic] by [Jesús Carrera](http://twitter.com/jesucarr)
+- [Getting Started with Mobile App Development with PhoneGap + Yeoman + AngularJS + Ionic](http://frontendmatters.com/getting-started-mobile-app-development-phonegap-yeoman-angularjs-ionic/) by [Jesús Carrera](http://twitter.com/jesucarr)
