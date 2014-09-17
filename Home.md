@@ -56,7 +56,6 @@
 - [My Workflow for Developing PhoneGap Applications](http://www.tricedesigns.com/2013/01/18/my-workflow-for-developing-phonegap-applications/) by [Andrew Trice](http://twitter.com/andytrice)
 - [最新版phonegap 2.6.0 入门教程 for android](http://www.quxing.info/2013/04/11/374/) by [Smeagol](http://twitter.com/star212)
 - Starting with PhoneGap, Android and Eclipse [Part 1](http://tboxmy.blogspot.com/2013/08/creating-android-app-with-phonegap-and.html), [Part 2](http://tboxmy.blogspot.com/2013/08/alert-pop-up-in-phonegap.html), [Part 3](http://tboxmy.blogspot.com/2013/08/using-handlerbars-and-jquery-in-phonegap.html) by [Nicholas](http://tboxmy.blogspot.com)
-- [Wall Putih](http://wallputih.blogspot.com) by Muh. Tsani
 - [Writing a Custom Camera Plugin for PhoneGap](http://codrspace.com/vote539/writing-a-custom-camera-plugin-for-phonegap/) by [Vote 539](https://github.com/vote539)
 - [Getting started with PhoneGap on Android](http://en.wikibooks.org/wiki/Android/PhoneGap) at Wikibooks.
 - [Getting Started with Mobile App Development with PhoneGap + Yeoman + AngularJS + Ionic](http://frontendmatters.com/getting-started-mobile-app-development-phonegap-yeoman-angularjs-ionic/) by [Jesús Carrera](http://twitter.com/jesucarr)
