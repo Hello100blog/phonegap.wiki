@@ -8,7 +8,7 @@ PhoneGap is generally limited to the security features of the platform on which 
 
 ## Device Security
 
-Most mobile operating systems now support hardware encryption. Hardware encryption gives a base level of protection to data on a mobile device when the device is locked. Some devices also support an encrypted data store here passwords and other sensitive data can be stored in an encrypted state.
+Most mobile operating systems now support hardware encryption. Hardware encryption gives a base level of protection to data on a mobile device when the device is locked. Some devices also support an encrypted data store where passwords and other sensitive data can be stored in an encrypted state.
 
 However, there are two caveats here to keep in mind. First, data is not secure if the user of the device does not enable locking of the device and second some of these hardware encryption approaches have been compromised.
 
