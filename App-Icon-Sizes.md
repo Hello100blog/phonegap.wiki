@@ -18,6 +18,8 @@
 - [iOS App Icon Sizes](http://mrgan.tumblr.com/post/708404794/ios-app-icon-sizes)
  
 ## Android
+- 192px (xxxhdpi)
+- 144px (xxhdpi) 
 - 96px (xhdpi) 
 - 72px (hdpi)
 - 48px (mdpi)
