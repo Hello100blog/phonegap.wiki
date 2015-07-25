@@ -14,7 +14,7 @@ By not working on the master branch, you ensure that the branch's history will n
 
 By creating a topic branch for each contribution, you effectively isolate your changes into a single branch of history. As long as the topic branch is up-to-date, your changes will merge cleanly into the main repository. If your contributions cannot be merged cleanly, the repository maintainer may have to reject your contribution until you update it.
 
-### Easier for the Maitainer
+### Easier for the Maintainer
 
 Maintainers like topic branches. It is easier to review the pull request and merge the commit into the main repository
 
