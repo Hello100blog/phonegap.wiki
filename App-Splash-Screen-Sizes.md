@@ -20,6 +20,12 @@
 - XHDPI:
   - Portrait: **720px1280px**
   - Landscape: **1280x720px**
+- XXHDPI:
+  - Portrait: **960px1600px**
+  - Landscape: **1600x960px**
+- XXXHDPI:
+  - Portrait: **1280px1920px**
+  - Landscape: **1920x1280px**
 
 ## Bada
 
